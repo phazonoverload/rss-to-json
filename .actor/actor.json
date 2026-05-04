@@ -1,0 +1,17 @@
+{
+	"$schema": "https://apify.com/schemas/v1/actor.ide.json",
+	"actorSpecification": 1,
+	"name": "rss-to-json",
+	"title": "RSS to JSON",
+	"description": "Converts RSS/Atom feeds to clean JSON output, preserving all feed metadata and item attributes.",
+	"version": "1.0",
+	"buildTag": "latest",
+	"meta": {
+		"templateId": "ts-empty",
+		"generatedBy": "opencode with deepseek-v4-flash"
+	},
+	"storages": {
+		"dataset": "./dataset_schema.json"
+	},
+	"dockerfile": "../Dockerfile"
+}

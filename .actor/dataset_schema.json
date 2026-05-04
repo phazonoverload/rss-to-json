@@ -1,0 +1,63 @@
+{
+    "actorSpecification": 1,
+    "fields": {},
+    "views": {
+        "overview": {
+            "title": "Overview",
+            "transformation": {
+                "fields": [
+                    "title",
+                    "link",
+                    "pubDate",
+                    "content",
+                    "contentSnippet",
+                    "categories",
+                    "creator",
+                    "enclosure",
+                    "guid"
+                ]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "title": {
+                        "label": "Title",
+                        "format": "text"
+                    },
+                    "link": {
+                        "label": "Link",
+                        "format": "link"
+                    },
+                    "pubDate": {
+                        "label": "Published",
+                        "format": "date"
+                    },
+                    "content": {
+                        "label": "Content",
+                        "format": "text"
+                    },
+                    "contentSnippet": {
+                        "label": "Snippet",
+                        "format": "text"
+                    },
+                    "categories": {
+                        "label": "Categories",
+                        "format": "array"
+                    },
+                    "creator": {
+                        "label": "Author",
+                        "format": "text"
+                    },
+                    "enclosure": {
+                        "label": "Enclosure",
+                        "format": "object"
+                    },
+                    "guid": {
+                        "label": "GUID",
+                        "format": "text"
+                    }
+                }
+            }
+        }
+    }
+}

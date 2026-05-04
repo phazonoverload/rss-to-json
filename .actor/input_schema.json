@@ -1,0 +1,15 @@
+{
+    "title": "RSS to JSON Input",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "feedUrl": {
+            "title": "RSS Feed URL",
+            "type": "string",
+            "description": "URL of the RSS or Atom feed to convert to JSON",
+            "prefill": "https://feeds.bbci.co.uk/news/rss.xml",
+            "editor": "textfield"
+        }
+    },
+    "required": ["feedUrl"]
+}

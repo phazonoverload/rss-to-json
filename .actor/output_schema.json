@@ -1,0 +1,16 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "RSS to JSON output",
+    "properties": {
+        "feedMetadata": {
+            "type": "string",
+            "title": "Feed Metadata",
+            "template": "{{links.apiDefaultKeyValueStoreUrl}}/keys/feed-metadata"
+        },
+        "dataset": {
+            "type": "string",
+            "title": "Feed Items",
+            "template": "{{links.apiDefaultDatasetUrl}}/items"
+        }
+    }
+}
