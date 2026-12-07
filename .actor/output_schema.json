@@ -5,7 +5,7 @@
         "feedMetadata": {
             "type": "string",
             "title": "Feed Metadata",
-            "template": "{{links.apiDefaultKeyValueStoreUrl}}/keys/feed-metadata"
+            "template": "{{links.apiDefaultKeyValueStoreUrl}}/records/feed-metadata"
         },
         "dataset": {
             "type": "string",

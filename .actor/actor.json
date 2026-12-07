@@ -8,10 +8,11 @@
 	"buildTag": "latest",
 	"meta": {
 		"templateId": "ts-empty",
-		"generatedBy": "opencode with deepseek-v4-flash"
+		"generatedBy": "Codex with GPT-6.1-sol"
 	},
 	"storages": {
 		"dataset": "./dataset_schema.json"
 	},
-	"dockerfile": "../Dockerfile"
+	"dockerfile": "../Dockerfile",
+	"output": "./output_schema.json"
 }
